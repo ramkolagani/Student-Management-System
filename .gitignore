@@ -1,0 +1,8 @@
+/bin/
+
+# Local database credentials
+db.properties
+
+# Compiled files
+*.class
+bin/
