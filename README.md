@@ -1,50 +1,55 @@
-
 # Student Management System
 
 ## Project Overview
-A Java-based Student Management System that allows users
-to manage student records using a MySQL database.
+The Student Management System is a Java-based console application developed to manage student records efficiently. It allows users to add, view, search, update, and delete student information using a MySQL database.
 
 ## Technologies Used
-- Java (JDK 24)
-- JDBC
+- Java (Core Java)
 - MySQL
+- JDBC (Java Database Connectivity)
 - Eclipse IDE
 
 ## Features
-1. Add Student
-2. View All Students
-3. Search Student
-4. Update Student
-5. Delete Student
-6. Exit Application
-
-## Concepts Used
-- Object-Oriented Programming
-- Classes and Objects
-- Constructors
-- Encapsulation
-- Exception Handling
-- JDBC Connectivity
-- PreparedStatement
-- SQL CRUD Operations
+- Add new student records.
+- View all student records.
+- Search students using Student ID.
+- Update existing student details.
+- Delete student records.
+- Validate user inputs.
+- Prevent duplicate student IDs.
 
 ## Project Structure
-- Student.java
-- Main.java
-- StudentService.java
-- StudentDAO.java
-- DBConnection.java
+
+```text
+StudentManagementSystem
+│
+└── src
+    └── com.sms
+        ├── Student.java
+        ├── StudentService.java
+        ├── StudentDAO.java
+        ├── DBConnection.java
+        └── Main.java
+```
 
 ## Database
-Database: student_db
-Table: students
+- Database: student_management
+- Table: students
+- Stores student ID, name, and age.
 
 ## How to Run
-1. Import the project into Eclipse.
-2. Configure the MySQL database.
-3. Add the MySQL JDBC driver.
-4. Update database credentials in DBConnection.java.
-5. Run Main.java.
+1. Clone or download this repository.
+2. Import the project into Eclipse IDE.
+3. Add the MySQL Connector/J library.
+4. Create the MySQL database and students table.
+5. Configure your MySQL username and password in DBConnection.java.
+6. Run Main.java.
 
+## CRUD Operations
+- Create – Add student details.
+- Read – View and search student records.
+- Update – Modify existing student details.
+- Delete – Remove student records.
 
+## Author
+Java Developer | Aspiring Java Full Stack Developer
