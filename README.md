@@ -57,19 +57,19 @@ Java Developer | Aspiring Java Full Stack Developer
 ## Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/screenshots/01-main-menu.webp)
+![Main Menu](screenshots/01-main-menu.webp)
 
 ### Add Student
-![Add Student](screenshots/screenshots/02-add-student.webp)
+![Add Student](screenshots/02-add-student.webp)
 
 ### View Students
-![View Students](screenshots/screenshots/03-view-students.webp)
+![View Students](screenshots/03-view-students.webp)
 
 ### Search Student
-![Search Student](screenshots/screenshots/04-search-student.webp)
+![Search Student](screenshots/04-search-student.webp)
 
 ### Update Student
-![Update Student](screenshots/screenshots/05-update-student.webp)
+![Update Student](screenshots/05-update-student.webp)
 
 ### Delete Student
-![Delete Student](screenshots/screenshots/06-delete-student.webp)
+![Delete Student](screenshots/06-delete-student.webp)
