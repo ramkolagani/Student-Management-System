@@ -53,3 +53,6 @@ StudentManagementSystem
 
 ## Author
 Java Developer | Aspiring Java Full Stack Developer
+
+## Screenshots
+ Main menu: 01-main-menu.webp - Add student: 02-add-student.webp - View students: 03-view-students.webp - Search student: 04-search-student.webp - Update student: 05-update-student.webp - Delete student: 06-delete-student.webp
